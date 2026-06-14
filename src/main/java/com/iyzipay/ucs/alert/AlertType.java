@@ -1,0 +1,12 @@
+package com.iyzipay.ucs.alert;
+
+public enum AlertType {
+
+    CONCURRENCY_CONFLICT,
+    ENCRYPTION_ERROR,
+    BATCH_OPERATION_FAILURE,
+    TENANT_VIOLATION,
+    AUDIT_LOG_FAILURE,
+    RATE_LIMIT_EXCEEDED,
+    DATA_INTEGRITY_ERROR
+}
